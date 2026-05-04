@@ -1,0 +1,44 @@
+.panel-header,
+.panel-main {
+    width: min(720px, calc(100% - 40px));
+}
+
+.panel-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 10%;
+    
+    height: 100px;
+    border-radius: 15px;
+
+    color: white;
+    background: radial-gradient(black, blue);
+}
+.panel-main{
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+
+    margin: auto;
+}
+.panel{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+
+    width: calc(50% - 10px);
+    height: 30px;
+    border-radius: 10px;
+
+    color: white;
+    background: radial-gradient(black, blue);
+    cursor: pointer;
+}
+
+.panel:hover {
+    background: radial-gradient(red, yellow);
+}
